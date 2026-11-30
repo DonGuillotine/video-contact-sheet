@@ -1,0 +1,17 @@
+{
+  "name": "video-contact-sheet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mediabunny": "1.66.5"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Video Contact Sheet</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/main.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Video contact sheet</h1>
+      <p>Turn six frames from a video into one image. The video stays on your device.</p>
+
+      <div class="controls">
+        <div>
+          <label for="video-file">Choose a video</label>
+          <input id="video-file" type="file" accept="video/*,.mp4,.mov,.webm,.mkv" />
+        </div>
+        <a id="download" hidden>Download PNG</a>
+      </div>
+
+      <p id="status" role="status" aria-live="polite"></p>
+      <figure id="result" hidden>
+        <figcaption id="details"></figcaption>
+        <canvas id="sheet" aria-label="Contact sheet of six video frames"></canvas>
+      </figure>
+    </main>
+  </body>
+</html>

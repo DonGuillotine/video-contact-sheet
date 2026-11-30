@@ -1,0 +1,55 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #172627;
+  background: #f2f6f4;
+  line-height: 1.5;
+}
+
+body { margin: 0; }
+
+main {
+  width: min(58rem, calc(100% - 2rem));
+  margin: clamp(2rem, 7vw, 5rem) auto;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.6rem);
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.controls {
+  margin-top: 1.75rem;
+  padding: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+  justify-content: space-between;
+  background: #fff;
+  border: 1px solid #c7d6d0;
+  border-radius: 1rem;
+}
+
+.controls > div { min-width: 0; }
+label { display: block; font-weight: 650; margin-bottom: 0.35rem; }
+input { max-width: 100%; font: inherit; }
+
+input::file-selector-button, #download {
+  font: inherit;
+  font-weight: 650;
+  color: #fff;
+  background: #176252;
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 0.55rem 0.85rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+:focus-visible { outline: 2px solid #176252; outline-offset: 3px; }
+
+figure { margin: 1rem 0 0; }
+figcaption { margin-bottom: 0.5rem; overflow-wrap: anywhere; }
+canvas { display: block; width: 100%; height: auto; border-radius: 0.55rem; }
